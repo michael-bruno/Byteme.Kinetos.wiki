@@ -2,12 +2,12 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 
 ## Inner Layer
 ### Incendite
-**Radiant** _(Boon)_
+**Radiant** (+)
 - While radiant, your weapons (and some offensive constructs) apply _Burning_ to enemies.
 
 > Base duration: `5 seconds`
 
-**Burning** _(Bane)_
+**Burning** (-)
 - While _Burning_, you take moderate damage over time
 - Coming into contact with other units, causes _Burning_ to spread
 
@@ -20,13 +20,13 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 > Is `Blockable` by shields
 
 ### Kinetite
-**Amped** _(Boon)_
+**Amped** (+)
 - While _Amped_, you gain bonus movement speed
 - Performing a _Jab_ while _Amped_ inflicts a target with _Shocked_
 
 > Base duration: `10`
 
-**Shocked** _(Bane)_
+**Shocked** (-)
 - When _Shocked_, you take a burst of damage which chains to nearby units
 
 > Base damage: `10 damage`
