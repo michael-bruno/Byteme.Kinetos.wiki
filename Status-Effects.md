@@ -40,5 +40,19 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 ***
 
 ### Tethys
-**Healing** (+)
-- While _Healing_, you regenerate health over time
+**Blessed** (+)
+- While _Blessed_, you regenerate health over time
+- Upon initial cast, you are cleansed of all negative status effects
+
+> Base duration: `5 seconds`
+
+> Base heal per tick: `5 health`
+
+**Withered** (-)
+- While _Withered_, you are slowed and take minor damage over time
+
+> Base duration: `5 seconds`
+
+> Base damage per tick: `1 damage`
+
+> Slow percentage: `20%`
