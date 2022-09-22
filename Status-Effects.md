@@ -60,3 +60,6 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 > Is `NOT Blockable` by shields
 
 ## Outer Layer
+### Plasma
+### Maelstrom
+### Baros
