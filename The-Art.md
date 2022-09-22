@@ -20,6 +20,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 > Is `Blockable` by shields
 
 ### Kinetite
+
 **Amped** (+)
 - While _Amped_, you gain bonus movement speed
 - Performing a _Jab_ while _Amped_ inflicts a target with _Shocked_
