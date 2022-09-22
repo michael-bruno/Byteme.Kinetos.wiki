@@ -1,6 +1,6 @@
 # The Art
 
-Through the guidance of the founders, Apollo and Artemis, the Cosmosphere Academy strives to unlock the secrets of the universe. The fundamentals of the **Art** was spurred by the discovery of **Cosmic Energy** being absorbed into special elements, known as _conduits_. The properties of the absorbed energy vary depending on the element that absorbs it.
+Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Academy strives to unlock the secrets of the universe. The fundamentals of the **Art** was spurred by the discovery of **Cosmic Energy** and its being absorbed into special elements, known as _conduits_. The properties of the absorbed energy vary depending on the element that absorbs it.
 
 ## Inner Layer
 ### Incendite
@@ -22,3 +22,15 @@ Through the guidance of the founders, Apollo and Artemis, the Cosmosphere Academ
 > Is `Blockable` by shields
 
 ### Kinetite
+**Amped** _(Boon)_
+- While _Amped_, you gain bonus movement speed
+- Performing a _Jab_ while __Amped_ inflicts a target with _Shocked_
+
+> Base duration: `10`
+
+**Shocked** _(Bane)_
+- When _Shocked_, you take a burst of damage which chains to nearby units
+
+> Base damage: `10 damage`
+
+> Base chain range: `10 studs`
