@@ -58,3 +58,5 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 > Slow percentage: `20%`
 
 > Is `NOT Blockable` by shields
+
+## Outer Layer
