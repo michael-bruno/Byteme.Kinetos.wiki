@@ -1,4 +1,4 @@
-Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Academy strives to unlock the secrets of the universe. The fundamentals of the **Art** was spurred by the discovery of **Cosmic Energy** and its being absorbed into special elements, known as _conduits_. The properties and effects of the absorbed energy vary depending on the element that absorbs it.
+Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Academy strives to unlock the secrets of the universe. The fundamentals of the **Art** was spurred by the discovery of **Cosmic Energy** and its absorption into special elements, known as _conduits_. The properties and effects of the absorbed energy vary depending on the element that absorbs it.
 
 ## Inner Layer
 ### Incendite
