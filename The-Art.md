@@ -13,7 +13,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 
 > Base duration: `5 seconds`
 
-> Base damage per tick: `5 damage`
+> Base damage per tick: `4 damage`
 
 > Base spread range: `2 studs`
 
@@ -32,3 +32,5 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 > Base damage: `10 damage`
 
 > Base chain range: `10 studs`
+
+> Is `Blockable` by shields
