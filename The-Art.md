@@ -24,7 +24,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 ### Kinetite
 **Amped** _(Boon)_
 - While _Amped_, you gain bonus movement speed
-- Performing a _Jab_ while __Amped_ inflicts a target with _Shocked_
+- Performing a _Jab_ while _Amped_ inflicts a target with _Shocked_
 
 > Base duration: `10`
 
