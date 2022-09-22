@@ -56,3 +56,5 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 > Base damage per tick: `1 damage`
 
 > Slow percentage: `20%`
+
+> Is `NOT Blockable` by shields
