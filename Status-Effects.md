@@ -3,7 +3,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 ## Inner Layer
 ### Incendite
 **Radiant** (+)
-- While radiant, your weapons (and **Incendite** constructs) apply _Burning_ to enemies.
+- While radiant, your weapons and **Incendite** constructs apply _Burning_ to enemies.
 
 > Base duration: `5 seconds`
 
