@@ -2,6 +2,8 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 
 ## Inner Layer (Tier 1)
 ### Incendite
+> _Emblazoned by potency, waiting to watch the world burn_
+
 **Radiant** (+)
 - While radiant, your weapons and **Incendite** constructs apply _Burning_ to enemies
 
@@ -24,6 +26,8 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 ***
 
 ### Kinetite
+> _Sparks crackle in enclosed fists, tendrils seeking victims_ 
+
 **Amped** (+)
 - While _Amped_, you gain `20%` bonus movement speed
 - Performing a _Jab_ while _Amped_ inflicts a target with _Shocked_
@@ -44,6 +48,8 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 ***
 
 ### Tethys
+> _Life and death, two sides of the same coin_
+
 **Blessed** (+)
 - While _Blessed_, you regenerate health over time
 - Upon initial cast, you are cleansed of all negative status effects
@@ -64,27 +70,34 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 > Is `NOT Blockable` by shields
 
 ## Outer Layer (Tier 2)
+The **Outer Layer** consists of compounds, combining the elements of the **Inner Layer** to create unique and more powerful effects.
+
 ### Plasma
+> _All encompass the Field, all energy is yours to take_
+
 **Magnetized** (+)
 - While _Magnetized_, you gain `50%` _Elemental_ damage  reduction, and `50%` of _Elemental_ damage taken is absorbed, regenerating your _Shields_
 - Your _Shields_ also gain `100%` max capacity, and any remaining shields above the default capacity persist after the duration has ended
 
 > Base duration: `3 seconds`
 
-**Repelled** (-)
-- While _Repelled_, you are _Slowed_, and your _Shields_ take damage over time at an increased rate and can no longer regenerate
+**Leeched** (-)
+- While _Leeched_, you are _Slowed_, and your _Shields_ take damage over time
+- The caster of the _Leeched_ effect, steals your _Shields_ equivalent to the damage, for themself
 
 > Base duration: `2 seconds`
 
 > Tick rate: `0.5 seconds`
 
-> Shield damage per tick: `10 damage`
+> Shield damage per tick: `5 damage`
 
 > Slow percentage: `40%`
 
 ***
 
 ### Maelstrom
+> _The immovable storm approaches, and it is you_
+
 **Gelid** (+)
 - While _Gelid_, you gain `30%` _Physical_ damage reduction and occasionally inflict _Shocked_ to nearby units
 - Performing a _Jab_ while _Gelid_, inflicts a target with _Spired_
@@ -99,6 +112,8 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 ***
 
 ### Baros
+> _The air hides its dark secret, lurking in the shadows_
+
 **Invisible** (+)
 - While _Invisible_, you gain `20%` bonus movement speed 
 - Performing an action breaks the _Invisibility_
