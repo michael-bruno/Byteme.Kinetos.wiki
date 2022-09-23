@@ -25,7 +25,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 
 ### Kinetite
 **Amped** (+)
-- While _Amped_, you gain bonus movement speed
+- While _Amped_, you gain `20%` bonus movement speed
 - Performing a _Jab_ while _Amped_ inflicts a target with _Shocked_
 
 > Base duration: `10`
@@ -96,4 +96,18 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 
 > Base duration: `2 seconds`
 
+***
+
 ### Baros
+**Invisible** (+)
+- While _Invisible_, you gain `20%` bonus movement speed 
+- Performing an action breaks the _Invisibility_
+
+> Base duration: `5 seconds`
+
+**Shrouded** (-)
+- While _Shrouded_, you are briefly blinded and slowed for `20%`
+
+> Base duration: `3 seconds`
+
+> Vision range while blinded: `5 studs`
