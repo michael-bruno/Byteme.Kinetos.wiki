@@ -57,7 +57,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 
 > Base duration: `5 seconds`
 
-> Base damage per tick: `1 damage`
+> Base damage per tick: `2 damage`
 
 > Slow percentage: `20%`
 
