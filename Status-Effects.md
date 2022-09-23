@@ -49,7 +49,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 > Base heal per tick: `5 health`
 
 **Withered** (-)
-- While _Withered_, you are slowed and take minor damage over time
+- While _Withered_, you are _Slowed_ and take minor damage over time
 
 > Base duration: `5 seconds`
 
@@ -61,9 +61,20 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 
 ## Outer Layer
 ### Plasma
+**Magnetized** (+)
+- While _Magnetized_, you gain `50%` _Elemental_ damage  reduction, and `50%` of _Elemental_ damage taken is absorbed, regenerating your _Shields_
+- Your _Shields_ also gain `100%` max capacity, and any remaining shields above the default capacity persist after the duration has ended
+
+> Base duration: `3 seconds`
+
+**Repelled** (-)
+- While _Repelled_, you are _Slowed_, and your _Shields_ take damage over time and can no longer regenerate
+
+> Base duration: `5 seconds`
+
 ### Maelstrom
 **Gelid** (+)
-- While _Gelid_, you gain bonus armor and occasionally inflict _Shocked_ to nearby units
+- While _Gelid_, you gain `30%` _Physical_ damage reduction and occasionally inflict _Shocked_ to nearby units
 - Performing a _Jab_ while _Gelid_, inflicts a target with _Spired_
 
 > Base duration: `5 seconds`
@@ -72,6 +83,5 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 - While _Spired_, you are frozen in place and are occasionally inflicted _Shocked_ at an increased rate
 
 > Base duration: `2 seconds`
-
 
 ### Baros
