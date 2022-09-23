@@ -73,7 +73,7 @@ _"Life and death, two sides of the same coin"_
 The **Outer Layer** consists of compounds, combining the elements of the **Inner Layer** to create unique and more powerful effects.
 
 ### Plasma
-> _All encompass the Field, all energy is yours to take_
+_"All encompass the Field, all energy is yours to take"_
 
 **Magnetized** (+)
 - While _Magnetized_, you gain `50%` _Elemental_ damage  reduction, and `50%` of _Elemental_ damage taken is absorbed, regenerating your _Shields_
