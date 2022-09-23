@@ -3,7 +3,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 ## Inner Layer
 ### Incendite
 **Radiant** (+)
-- While radiant, your weapons and **Incendite** constructs apply _Burning_ to enemies.
+- While radiant, your weapons and **Incendite** constructs apply _Burning_ to enemies
 
 > Base duration: `5 seconds`
 
@@ -62,4 +62,16 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 ## Outer Layer
 ### Plasma
 ### Maelstrom
+**Gelid** (+)
+- While _Gelid_, you gain bonus armor and occasionally inflict _Shocked_ to nearby units
+- Performing a _Jab_ while _Gelid_, inflicts a target with _Spired_
+
+> Base duration: `5 seconds`
+
+**Spired** (-)
+- While _Spired_, you are frozen in place and are occasionally inflicted _Shocked_ at an increased rate
+
+> Base duration: `2 seconds`
+
+
 ### Baros
