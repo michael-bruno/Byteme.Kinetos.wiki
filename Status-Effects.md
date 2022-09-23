@@ -2,7 +2,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 
 ## Inner Layer (Tier 1)
 ### Incendite
-> _Emblazoned by potency, waiting to watch the world burn_
+_"Emblazoned by potency, waiting to watch the world burn"_
 
 **Radiant** (+)
 - While radiant, your weapons and **Incendite** constructs apply _Burning_ to enemies
@@ -26,7 +26,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 ***
 
 ### Kinetite
-> _Sparks crackle in enclosed fists, tendrils seeking victims_ 
+_"Sparks crackle in enclosed fists, tendrils seeking victims"_ 
 
 **Amped** (+)
 - While _Amped_, you gain `20%` bonus movement speed
@@ -48,7 +48,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 ***
 
 ### Tethys
-> _Life and death, two sides of the same coin_
+_"Life and death, two sides of the same coin"_
 
 **Blessed** (+)
 - While _Blessed_, you regenerate health over time
