@@ -96,7 +96,7 @@ _"All encompass the Field, all energy is yours to take"_
 ***
 
 ### Maelstrom
-> _The immovable storm approaches, and it is you_
+_"The immovable storm approaches, and it is you"_
 
 **Gelid** (+)
 - While _Gelid_, you gain `30%` _Physical_ damage reduction and occasionally inflict _Shocked_ to nearby units
@@ -112,7 +112,7 @@ _"All encompass the Field, all energy is yours to take"_
 ***
 
 ### Baros
-> _The air hides its dark secret, lurking in the shadows_
+_"The air hides its dark secret, lurking in the shadows"_
 
 **Invisible** (+)
 - While _Invisible_, you gain `20%` bonus movement speed 
