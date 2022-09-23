@@ -82,6 +82,8 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 
 > Slow percentage: `40%`
 
+***
+
 ### Maelstrom
 **Gelid** (+)
 - While _Gelid_, you gain `30%` _Physical_ damage reduction and occasionally inflict _Shocked_ to nearby units
