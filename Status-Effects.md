@@ -19,7 +19,7 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 
 > Base damage per tick: `5 damage`
 
-> Base spread range: `2 studs`
+> Base spread range: `5 studs`
 
 > Is `Blockable` by shields
 
