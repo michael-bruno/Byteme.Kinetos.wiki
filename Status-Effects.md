@@ -1,6 +1,6 @@
 Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Academy strives to unlock the secrets of the universe. The fundamentals of the **Art** was spurred by the discovery of **Cosmic Energy** and its absorption into special elements, known as _conduits_. The properties and effects of the absorbed energy vary depending on the element that absorbs it.
 
-## Inner Layer
+## Inner Layer (Tier 1)
 ### Incendite
 **Radiant** (+)
 - While radiant, your weapons and **Incendite** constructs apply _Burning_ to enemies
@@ -13,7 +13,9 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 
 > Base duration: `5 seconds`
 
-> Base damage per tick: `4 damage`
+> Tick rate: `1 second`
+
+> Base damage per tick: `5 damage`
 
 > Base spread range: `2 studs`
 
@@ -34,6 +36,8 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 > Base damage: `10 damage`
 
 > Base chain range: `10 studs`
+
+> Base max chaining: `2`
 
 > Is `Blockable` by shields
 
@@ -59,7 +63,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 
 > Is `NOT Blockable` by shields
 
-## Outer Layer
+## Outer Layer (Tier 2)
 ### Plasma
 **Magnetized** (+)
 - While _Magnetized_, you gain `50%` _Elemental_ damage  reduction, and `50%` of _Elemental_ damage taken is absorbed, regenerating your _Shields_
@@ -68,9 +72,15 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 > Base duration: `3 seconds`
 
 **Repelled** (-)
-- While _Repelled_, you are _Slowed_, and your _Shields_ take damage over time and can no longer regenerate
+- While _Repelled_, you are _Slowed_, and your _Shields_ take damage over time at an increased rate and can no longer regenerate
 
-> Base duration: `5 seconds`
+> Base duration: `2 seconds`
+
+> Tick rate: `0.5 seconds`
+
+> Shield damage per tick: `10 damage`
+
+> Slow percentage: `40%`
 
 ### Maelstrom
 **Gelid** (+)
@@ -80,7 +90,7 @@ Through the guidance of the founders, _Apollo_ and _Artemis_, the Cosmosphere Ac
 > Base duration: `5 seconds`
 
 **Spired** (-)
-- While _Spired_, you are frozen in place and are occasionally inflicted _Shocked_ at an increased rate
+- While _Spired_, you are frozen in place and are occasionally inflicted _Shocked_
 
 > Base duration: `2 seconds`
 
