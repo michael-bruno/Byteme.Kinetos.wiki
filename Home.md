@@ -5,6 +5,7 @@ Kinetos is a **Multiplayer Battle Arena** game, where players can hone their ski
 ## Gameplay
 ### PvE
 **Exploring the Wildlands**
+
 **Defending the Academy**
 
 ### PvP
