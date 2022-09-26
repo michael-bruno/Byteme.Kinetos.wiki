@@ -11,7 +11,6 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 
 **Burning** (-)
 - While _Burning_, you take moderate damage over time
-- Coming into contact with other units, causes _Burning_ to spread
 
 > Base duration: `5 seconds`
 
