@@ -1,5 +1,8 @@
 # Spells
 
+## Wild Magic
+_"Wild and untamed, chaotic and unpredictable"_
+
 ## Inner Layer (Tier 1)
 ### Incendite
 _"Emblazoned by potency, waiting to watch the world burn"_
