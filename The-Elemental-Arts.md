@@ -96,7 +96,7 @@ _"Sparks crackle in enclosed fists, tendrils seeking victims"_
 
 > Duration: `30 seconds`
 
-> Strike damage: `50 (Kinetite)`
+> Damage per strike: `50 (Kinetite)`
 
 ### Ranger
 **ULTIMATE - Lightning Rod**
