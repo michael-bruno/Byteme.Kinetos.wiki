@@ -49,6 +49,8 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 **Immolating Aura**
 - Project a flaming aura, applying _Burning_ to nearby enemies and _Radiant_ to allies
 
+> Duration: `15 seconds`
+
 > Applies `Burning` to enemies
 
 > Applies `Radiant` to allies
