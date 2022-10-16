@@ -79,13 +79,40 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 
 > Applies `Combust` to enemies
 
+**ULTIMATE - Breath of the Dragon**
+- Construct a powerful flamethrower, firing up to 3 enormous Incendite shells that create burning zones wherever they land
+
+> Damage per shot:  `150 (Incendite)`
+
+> Burning zone duration: `20 seconds`
+
 ## Kinetite
 _"Sparks crackle in enclosed fists, tendrils seeking victims"_
 
 ### Vanguard
+**ULIMATE - Overcharged**
+- Become _Amped_ for an extended period of time
+- Your _Unarmed_ strikes deal high damage and apply _Shocked_ on every hit
+
+> Duration: `30 seconds`
+
+> Strike damage: `50 (Kinetite)`
+
 ### Ranger
+**ULTIMATE - Lightning Rod**
+- Throw a spear that can impale enemies or the ground, once impaled the area is struck by a lightning strike dealing massive damage in an area
+- For a moderate time, enemies in the area are _Shocked_
+
+> Impale damage: `100 (Kinetite)`
+
+> Lightning strike damage: `500 (Kinetite)`
+
+> Shocking field duration: `15 seconds`
+
 ### Enchanter
 **Kinetic Battery**
 - After sprinting while unarmed for `4` seconds, become _Amped_
 
 > Applies `Amped` to yourself
+
+**ULTIMATE - 
