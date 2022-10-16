@@ -36,9 +36,10 @@ _"Sparks crackle in enclosed fists, tendrils seeking victims"_
 
 **Amped** (+)
 - While _Amped_, you gain `20%` bonus movement speed
-- Performing a _Jab_ while _Amped_ inflicts a target with _Shocked_
+- Your next _Unarmed strike_ while _Amped_ inflicts a target with _Shocked_
 
 > Base duration: `10`
+
 
 **Shocked** (-)
 - When _Shocked_, you take a burst of damage which chains to nearby units
@@ -82,10 +83,14 @@ The **Outer Layer** consists of compounds, combining the elements of the **Inner
 _"All encompass the Field, all energy is yours to take"_
 
 **Magnetized** (+)
-- While _Magnetized_, you gain `50%` _Elemental_ damage  reduction, and `50%` of _Elemental_ damage taken is absorbed, regenerating your _Shields_
+- While _Magnetized_, you gain `50%` _Elemental_ damage  reduction
 - Your _Shields_ also gain `100%` max capacity, and any remaining shields above the default capacity persist after the duration has ended
 
 > Base duration: `3 seconds`
+
+**Shielded** (+)
+- Gain a plasma shield that absorbs damage
+- Shield health is indicated with an overlay on your health bar
 
 **Leeched** (-)
 - While _Leeched_, you are _Slowed_, and your _Shields_ take damage over time
