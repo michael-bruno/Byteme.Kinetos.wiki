@@ -66,11 +66,12 @@ _"Life and death, two sides of the same coin"_
 > Base heal per tick: `5 health`
 
 **Withered** (-)
-- While _Withered_, you are _Slowed_ and take minor damage over time
+- While _Withered_, you are _Slowed_ and take damage over time
+- You also take `20%` additional physical damage
 
 > Base duration: `5 seconds`
 
-> Base damage per tick: `2 damage`
+> Base damage per tick: `5 damage`
 
 > Slow percentage: `20%`
 
