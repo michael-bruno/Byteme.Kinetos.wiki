@@ -83,8 +83,7 @@ The **Outer Layer** consists of compounds, combining the elements of the **Inner
 _"All encompass the Field, all energy is yours to take"_
 
 **Magnetized** (+)
-- While _Magnetized_, you gain `50%` _Elemental_ damage  reduction
-
+- While _Magnetized_, you gain `50%` elemental damage resistance
 > Base duration: `3 seconds`
 
 **Shielded** (+)
