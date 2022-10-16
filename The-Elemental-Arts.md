@@ -47,10 +47,27 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 ### Enchanter
 
 **Immolating Aura**
-- Project a concentrated aura, applying _Burning_ to nearby enemies and _Radiant_ to allies
+- Project a flaming aura, applying _Burning_ to nearby enemies and _Radiant_ to allies
+
+> Applies `Burning` to enemies
+
+> Applies `Radiant` to allies
+
+**Construct Barrier**
+- Project a construct of flames, providing cover and _Burning_ nearby enemies
+
+> Applies `Burning` to enemies
+
+**Combustion Beam**
+- Fire a long range beam, applying _Combust_ to enemies hit
+
+> Applies `Combust` to enemies
 
 ## Kinetite
 _"Sparks crackle in enclosed fists, tendrils seeking victims"_
 
+### Vanguard
+### Ranger
+### Enchanter
 **Kinetic Battery**
 - After sprinting while unarmed for `4` seconds, become _Amped_ 
