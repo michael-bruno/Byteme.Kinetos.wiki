@@ -27,16 +27,27 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 
 ### Ranger
 **Scorch Grenade**
-- Throw a fire ball, _Burning_ enemies it comes into contact with
-- Once it lands, it creates an zone of fire that applies and refreshes _Burning_ to enemies and _Radiant_ to allies
+- Throw an Incendite cartridge, _Burning_ enemies it comes into contact with
+- Once it lands, it creates a fiery zone that applies _Burning_ to enemies and _Radiant_ to allies
 
 > Applies `Radiant` to allies
 
 > Applies `Burning` to enemies
 
+**Immolating Wave**
+- Project a moving wave of fire in front of you, applying _Burning_ to enemies
+
+> Applies `Burning` to enemies
+
+**Spontaneous Combustion**
+- Snap and cause enemies in front of you to _Combust_
+
+> Applies `Combust` to enemies 
+
 ### Enchanter
 
-
+**Immolating Aura**
+- Project a concentrated aura, applying _Burning_ to nearby enemies and _Radiant_ to allies
 
 ## Kinetite
 _"Sparks crackle in enclosed fists, tendrils seeking victims"_
