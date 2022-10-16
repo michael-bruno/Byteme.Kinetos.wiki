@@ -21,7 +21,7 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 
 > Is `Blockable` by shields
 
-**Immolate** (-)
+**Combust** (-)
 - Cause enemies to explode and apply _Burning_ to nearby enemies
 - Enemies who are already _Burning_ take additional damage
 
