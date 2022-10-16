@@ -93,16 +93,10 @@ _"All encompass the Field, all energy is yours to take"_
 - Shield health is indicated with an overlay on your health bar
 
 **Leeched** (-)
-- While _Leeched_, you are _Slowed_, and your _Shields_ take damage over time
-- The caster of the _Leeched_ effect, steals your _Shields_ equivalent to the damage, for themself
+- While _Leeched_, targets take ‘20%’ additional elemental damage
+- 50% of elemental damage done to _Leeched_ targets are given to the caster as Shields
 
-> Base duration: `2 seconds`
-
-> Tick rate: `0.5 seconds`
-
-> Shield damage per tick: `5 damage`
-
-> Slow percentage: `40%`
+> Base duration: `5 seconds`
 
 ***
 
