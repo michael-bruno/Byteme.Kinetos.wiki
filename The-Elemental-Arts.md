@@ -25,6 +25,11 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 
 > Applies `Burning` to enemies
 
+**ULTIMATE - Fury of the Dragon**
+- Perform 3 high-damage, _Burning_ strikes: 2 short range punches followed by 1 medium range kick
+
+> Damage: `150 > 150 > 300 (Incendite)`
+
 ### Ranger
 **Scorch Grenade**
 - Throw an Incendite cartridge, _Burning_ enemies it comes into contact with
@@ -43,6 +48,12 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 - Snap and cause enemies in front of you to _Combust_
 
 > Applies `Combust` to enemies 
+
+**ULTIMATE - Spirit of Helios**
+- Conjure a flaming bow and fire up to 5 explosive arrows
+- Each arrow does high damage in a moderate radius and _Combusts_ enemies directly hit and _Burns_ enemies caught in the radius
+
+> Damage per arrow: `100 (Incendite)`
 
 ### Enchanter
 
