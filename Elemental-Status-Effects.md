@@ -84,7 +84,6 @@ _"All encompass the Field, all energy is yours to take"_
 
 **Magnetized** (+)
 - While _Magnetized_, you gain `50%` _Elemental_ damage  reduction
-- Your _Shields_ also gain `100%` max capacity, and any remaining shields above the default capacity persist after the duration has ended
 
 > Base duration: `3 seconds`
 
