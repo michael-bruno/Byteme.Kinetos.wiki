@@ -70,4 +70,6 @@ _"Sparks crackle in enclosed fists, tendrils seeking victims"_
 ### Ranger
 ### Enchanter
 **Kinetic Battery**
-- After sprinting while unarmed for `4` seconds, become _Amped_ 
+- After sprinting while unarmed for `4` seconds, become _Amped_
+
+> Applies `Amped` to yourself
