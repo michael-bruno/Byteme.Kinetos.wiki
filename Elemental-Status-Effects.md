@@ -25,6 +25,10 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 - Cause enemies to explode and apply _Burning_ to nearby enemies
 - Enemies who are already _Burning_ take additional damage
 
+> Damage: `20 damage`
+
+> Additional damage: `10 damage`
+
 ***
 
 ### Kinetite
@@ -39,11 +43,11 @@ _"Sparks crackle in enclosed fists, tendrils seeking victims"_
 **Shocked** (-)
 - When _Shocked_, you take a burst of damage which chains to nearby units
 
-> Base damage: `10 damage`
+> Base damage: `5 damage`
 
-> Base chain range: `10 studs`
+> Base chain range: `20 studs`
 
-> Base max chaining: `2`
+> Base max chaining: `4`
 
 > Is `Blockable` by shields
 
