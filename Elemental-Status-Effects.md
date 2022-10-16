@@ -17,11 +17,13 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 
 > Base duration: `5 seconds`
 
-> Tick rate: `1 second`
-
 > Base damage per tick: `5 damage`
 
 > Is `Blockable` by shields
+
+**Immolate** (-)
+- Cause enemies to explode and apply _Burning_ to nearby enemies
+- Enemies who are already _Burning_ take additional damage
 
 ***
 
