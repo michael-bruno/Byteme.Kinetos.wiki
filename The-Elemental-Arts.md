@@ -58,8 +58,11 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 
 > Applies `Burning` to enemies
 
-**Combustion Beam**
-- Fire a long range beam, applying _Combust_ to enemies hit
+**Combustion Dart**
+- Fire a precision dart that explodes and applies `Combusts` in a moderate radius
+- Does high damage to targets that are hit directly
+
+> Damage: `30 (Incendite)`
 
 > Applies `Combust` to enemies
 
