@@ -30,6 +30,8 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 
 > Damage: `150 > 150 > 300 (Incendite)`
 
+> Applies `Burning` to enemies
+
 ### Ranger
 **Scorch Grenade**
 - Throw an Incendite cartridge, _Burning_ enemies it comes into contact with
@@ -54,6 +56,10 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 - Each arrow does high damage in a moderate radius and _Combusts_ enemies directly hit and _Burns_ enemies caught in the radius
 
 > Damage per arrow: `100 (Incendite)`
+
+> Applies `Burning` to enemies
+
+> Applies `Combust` to enemies
 
 ### Enchanter
 
@@ -86,6 +92,8 @@ _"Emblazoned by potency, waiting to watch the world burn"_
 
 > Burning zone duration: `20 seconds`
 
+> Applies `Burning`
+
 ## Kinetite
 _"Sparks crackle in enclosed fists, tendrils seeking victims"_
 
@@ -100,7 +108,7 @@ _"Sparks crackle in enclosed fists, tendrils seeking victims"_
 
 ### Ranger
 **ULTIMATE - Lightning Rod**
-- Throw a spear that can impale enemies or the ground, once impaled the area is struck by a lightning strike dealing massive damage in an area
+- Throw a spear that can impale enemies or surfaces. Once impaled the area is struck by a lightning strike dealing massive damage in an area
 - For a moderate time, enemies in the area are _Shocked_
 
 > Impale damage: `100 (Kinetite)`
