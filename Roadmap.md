@@ -6,6 +6,7 @@
 > - PvP / PvE damage system
 > - AI entity design
 > - Player progression system design
+> - NPC and quest system
 > - Map design
 
 2. Showcase phase
