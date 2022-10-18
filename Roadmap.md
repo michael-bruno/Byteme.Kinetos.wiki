@@ -5,6 +5,7 @@
 > - Spell system design
 > - PvP / PvE damage system
 > - AI entity design
+> - Player Inventory system
 > - Player progression system design
 > - NPC and quest system
 > - Map design
