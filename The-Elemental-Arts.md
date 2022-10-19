@@ -100,7 +100,8 @@ _"Sparks crackle in enclosed fists, tendrils seeking victims"_
 ### Vanguard
 **ULIMATE - Overcharged**
 - Become _Amped_ for an extended period of time
-- Your _Unarmed_ strikes deal high damage and apply _Shocked_ on every hit
+- You stow your melee weapon and are forced to use _Unarmed_ strikes for the ability's duration
+- Your _Unarmed_ strikes gain increased attack speed and deal high damage and apply _Shocked_ on every hit
 
 > Duration: `30 seconds`
 
@@ -123,4 +124,9 @@ _"Sparks crackle in enclosed fists, tendrils seeking victims"_
 
 > Applies `Amped` to yourself
 
-**ULTIMATE - 
+**ULTIMATE - Universal Amplifier**
+- Place down a universal amplifier, _Amping_ all allies in its radius and _Shocking_ nearby enemies in a large zone
+
+> Applies `Amped` to allies
+
+> Applies `Shock` to enemies
