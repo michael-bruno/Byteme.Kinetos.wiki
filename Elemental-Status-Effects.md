@@ -44,7 +44,7 @@ _"Sparks crackle in enclosed fists, tendrils seeking victims"_
 **Shocked** (-)
 - When _Shocked_, you take a burst of damage which chains to nearby units
 
-> Base damage: `5 damage`
+> Base damage: `10 damage`
 
 > Base chain range: `20 studs`
 
